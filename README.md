@@ -1,3 +1,65 @@
+# 🎉 Tier Events App
+
+A full-stack event listing platform using **Next.js**, **Supabase**, and **Clerk**. Events are shown based on your **subscription tier**: `free`, `silver`, `gold`, or `platinum`.
+
+---
+
+## 🚀 Features
+
+- 🔐 Auth with Clerk
+- 🎯 Tier-based filtering (higher tiers can view lower tier events)
+- 🔒 Supabase with RLS enabled
+- 💻 Responsive UI with Tailwind CSS
+- 🗓️ Events sorted by date
+- 🌈 Clean and modern UI
+
+---
+
+## 🔐 Environment Setup
+
+Create a `.env.local` file and add:
+
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_key
+CLERK_SECRET_KEY=your_key
+NEXT_PUBLIC_SUPABASE_URL=your_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_key
+
+
+---
+
+## 🧪 Demo Users
+
+| Tier      | Email                | Password     |
+|-----------|----------------------|--------------|
+| Free      | free@example.com     | password123  |
+| Silver    | silver@example.com   | password123  |
+| Gold      | gold@example.com     | password123  |
+| Platinum  | platinum@example.com | password123  |
+
+---
+
+## 📦 Tech Stack
+
+- Next.js 15
+- Clerk.dev (Authentication)
+- Supabase (Database + RLS)
+- Tailwind CSS
+- TypeScript
+
+---
+
+## 🔗 Live URL
+
+👉 [tier-events-dyof.vercel.app](https://tier-events-dyof.vercel.app)
+
+---
+
+## 👨‍💻 Author
+
+Built with ❤️ by Nishanth H S
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
